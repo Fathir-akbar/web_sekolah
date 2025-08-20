@@ -14,8 +14,8 @@ export default function Home() {
         <div className="flex flex-col md:flex-row items-center gap-8">
           <div className="flex-1 flex justify-center">
             <Image
-              src="/gedung-asrama-al-irsyad.jpeg"
-              alt="Gedung Asrama Al Irsyad"
+              src="/psb.jpg"
+              alt="PSB Al Irsyad"
               width={350}
               height={220}
               className="rounded-lg shadow-md object-cover"
